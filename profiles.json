@@ -1,26 +1,113 @@
 {
  "scholar": {
-  "citations": 192, "citations_since": 192, "h_index": 7, "h_index_since": 7, "i10_index": 6, "i10_index_since": 6,
-  "citations_by_year": {"2022": 1, "2023": 0, "2024": 39, "2025": 61, "2026": 90},
+  "citations": 200,
+  "citations_since": 200,
+  "h_index": 7,
+  "h_index_since": 7,
+  "i10_index": 6,
+  "i10_index_since": 6,
+  "citations_by_year": {
+   "2022": 1,
+   "2023": 0,
+   "2024": 39,
+   "2025": 61,
+   "2026": 98
+  },
   "publications": [
-   {"title": "Three-dimensional printable construction material and methods of preparation and printing", "year": 2026, "cited_by": 0},
-   {"title": "Flue gas carbonation of earth-based building materials stabilized by blended binders", "year": 2026, "cited_by": 4},
-   {"title": "Low-clay soil as fine aggregate in 3D printed concrete: insights into fresh and hardened properties", "year": 2025, "cited_by": 7},
-   {"title": "Development of Carbon Sequestering 3D-Printable Stabilized Earth Materials: Investigation into Engineering Performance and Resistance Against Acid Attack", "year": 2025, "cited_by": 1},
-   {"title": "3D printing with stabilized earth: Material development and effect of carbon sequestration on engineering performance", "year": 2024, "cited_by": 37},
-   {"title": "Enhancement of engineering properties of cement mortars with masonry construction and demolition fines via carbon dioxide utilization, storage and chemical treatment", "year": 2024, "cited_by": 15},
-   {"title": "Carbon dioxide sequestration in mortars with excavated soil: Engineering performances and environmental benefits", "year": 2024, "cited_by": 20},
-   {"title": "Development of 3D printable stabilized earth-based construction materials using excavated soil: Evaluation of fresh and hardened properties", "year": 2024, "cited_by": 49},
-   {"title": "Influence of carbon sequestration in natural clay on engineering properties of cement-lime stabilized soil mortars", "year": 2023, "cited_by": 16},
-   {"title": "Sequestration and utilization of carbon dioxide to improve engineering properties of cement-based construction materials with recycled brick powder: a pathway for cleaner construction", "year": 2023, "cited_by": 40},
-   {"title": "Flow Characteristics of Cement Mortar with Varied Silica Fume for Additive Construction", "year": 2022, "cited_by": 1},
-   {"title": "Evaluation of Model 3D Printer and Design Mix for 3D Concrete Printing", "year": 2021, "cited_by": 2}
+   {
+    "title": "THREE-DIMENSIONAL PRINTABLE CONSTRUCTION MATERIAL AND METHODS OF PREPARATION AND PRINTING",
+    "authors": "Souradeep Gupta, Ashutosh Dwivedi, Sahana C M, Prabhath Ranjan Kumar Soda",
+    "venue": "IN Patent 584611 (Granted)",
+    "year": 2026,
+    "cited_by": 0
+   },
+   {
+    "title": "Flue gas carbonation of earth-based building materials stabilized by blended binders",
+    "authors": "S Gupta, PRK Soda, A Dwivedi, CM Sahana",
+    "venue": "Construction and Building Materials 506, 144809",
+    "year": 2026,
+    "cited_by": 5
+   },
+   {
+    "title": "Low-clay soil as fine aggregate in 3D printed concrete: insights into fresh and hardened properties",
+    "authors": "S Kumar, A Kumar, A Pundir, A Dwivedi, PRK Soda, S CM, S Gupta, ...",
+    "venue": "Journal of Sustainable Cement-Based Materials 14 (7), 1387-1403",
+    "year": 2025,
+    "cited_by": 7
+   },
+   {
+    "title": "Development of Carbon Sequestering 3D-Printable Stabilized Earth Materials: Investigation into Engineering Performance and Resistance Against Acid Attack",
+    "authors": "S Gupta, CM Sahana, PRK Soda, A Dwivedi",
+    "venue": "International Conference on Bio-Based Building Materials, 587-598",
+    "year": 2025,
+    "cited_by": 1
+   },
+   {
+    "title": "3D printing with stabilized earth: Material development and effect of carbon sequestration on engineering performance",
+    "authors": "CM Sahana, PRK Soda, A Dwivedi, S Kumar, A Kumar, A Pundir, A Dixit, ...",
+    "venue": "Cement and Concrete Composites 152, 105653",
+    "year": 2024,
+    "cited_by": 39
+   },
+   {
+    "title": "Enhancement of engineering properties of cement mortars with masonry construction and demolition fines via carbon dioxide utilization, storage and chemical treatment",
+    "authors": "A Dwivedi, R Bollam, S Gupta",
+    "venue": "Construction and Building Materials 439, 137355",
+    "year": 2024,
+    "cited_by": 15
+   },
+   {
+    "title": "Carbon dioxide sequestration in mortars with excavated soil: Engineering performances and environmental benefits",
+    "authors": "A Dwivedi, S Gupta",
+    "venue": "Science of The Total Environment 917, 170285",
+    "year": 2024,
+    "cited_by": 21
+   },
+   {
+    "title": "Development of 3D printable stabilized earth-based construction materials using excavated soil: Evaluation of fresh and hardened properties",
+    "authors": "A Dwivedi, PRK Soda, CM Sahana, S Gupta",
+    "venue": "Science of The Total Environment, 171654",
+    "year": 2024,
+    "cited_by": 53
+   },
+   {
+    "title": "Influence of carbon sequestration in natural clay on engineering properties of cement-lime stabilized soil mortars",
+    "authors": "A Dwivedi, S Gupta",
+    "venue": "Developments in the Built Environment 16, 100270",
+    "year": 2023,
+    "cited_by": 16
+   },
+   {
+    "title": "Sequestration and utilization of carbon dioxide to improve engineering properties of cement-based construction materials with recycled brick powder: a pathway for cleaner …",
+    "authors": "P Sahoo, A Dwivedi, SM Tuppad, S Gupta",
+    "venue": "Construction and Building Materials 395, 132268",
+    "year": 2023,
+    "cited_by": 40
+   },
+   {
+    "title": "Flow Characteristics of Cement Mortar with Varied Silica Fume for Additive Construction",
+    "authors": "A Diwan, SS Patel, A Pal, A Dwivedi, JP Shukla, SK Panthi, R Agrawal",
+    "venue": "International Conference on Recent Advances in Civil Engineering, 191-201",
+    "year": 2022,
+    "cited_by": 1
+   },
+   {
+    "title": "Evaluation of Model 3D Printer and Design Mix for 3D Concrete Printing",
+    "authors": "A Dwivedi, A Pal, SS Patel, A Chourasia, AK Jain",
+    "venue": "Advances in Construction Materials and Sustainable Environment: Select …",
+    "year": 2021,
+    "cited_by": 2
+   }
   ],
+  "photo": null,
   "url": "https://scholar.google.com/citations?user=fG0DAJgAAAAJ",
-  "updated": "2026-10-30"
+  "updated": "2026-11-12"
  },
  "researchgate": {
-  "score": 95.1, "citations": 173, "h_index": 6, "research_items": 14,
+  "score": 95.1,
+  "citations": 173,
+  "h_index": 6,
+  "research_items": 14,
   "url": "https://www.researchgate.net/profile/Ashutosh-Dwivedi-9",
   "updated": "2026-10-30"
  }

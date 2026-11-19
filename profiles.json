@@ -1,17 +1,15 @@
 {
  "scholar": {
-  "citations": 200,
-  "citations_since": 200,
+  "citations": 202,
+  "citations_since": 202,
   "h_index": 7,
   "h_index_since": 7,
   "i10_index": 6,
   "i10_index_since": 6,
   "citations_by_year": {
-   "2022": 1,
-   "2023": 0,
    "2024": 39,
    "2025": 61,
-   "2026": 98
+   "2026": 100
   },
   "publications": [
    {
@@ -61,7 +59,7 @@
     "authors": "A Dwivedi, S Gupta",
     "venue": "Science of The Total Environment 917, 170285",
     "year": 2024,
-    "cited_by": 21
+    "cited_by": 22
    },
    {
     "title": "Development of 3D printable stabilized earth-based construction materials using excavated soil: Evaluation of fresh and hardened properties",
@@ -75,7 +73,7 @@
     "authors": "A Dwivedi, S Gupta",
     "venue": "Developments in the Built Environment 16, 100270",
     "year": 2023,
-    "cited_by": 16
+    "cited_by": 17
    },
    {
     "title": "Sequestration and utilization of carbon dioxide to improve engineering properties of cement-based construction materials with recycled brick powder: a pathway for cleaner …",
@@ -101,7 +99,7 @@
   ],
   "photo": null,
   "url": "https://scholar.google.com/citations?user=fG0DAJgAAAAJ",
-  "updated": "2026-11-12"
+  "updated": "2026-11-19"
  },
  "researchgate": {
   "score": 95.1,

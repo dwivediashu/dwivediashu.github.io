@@ -1,7 +1,7 @@
 {
  "scholar": {
-  "citations": 202,
-  "citations_since": 202,
+  "citations": 203,
+  "citations_since": 203,
   "h_index": 7,
   "h_index_since": 7,
   "i10_index": 6,
@@ -9,7 +9,7 @@
   "citations_by_year": {
    "2024": 39,
    "2025": 61,
-   "2026": 100
+   "2026": 101
   },
   "publications": [
    {
@@ -45,7 +45,7 @@
     "authors": "CM Sahana, PRK Soda, A Dwivedi, S Kumar, A Kumar, A Pundir, A Dixit, ...",
     "venue": "Cement and Concrete Composites 152, 105653",
     "year": 2024,
-    "cited_by": 39
+    "cited_by": 40
    },
    {
     "title": "Enhancement of engineering properties of cement mortars with masonry construction and demolition fines via carbon dioxide utilization, storage and chemical treatment",
@@ -99,7 +99,7 @@
   ],
   "photo": null,
   "url": "https://scholar.google.com/citations?user=fG0DAJgAAAAJ",
-  "updated": "2026-11-19"
+  "updated": "2026-11-23"
  },
  "researchgate": {
   "score": 95.1,

@@ -1,7 +1,7 @@
 {
  "scholar": {
-  "citations": 203,
-  "citations_since": 203,
+  "citations": 205,
+  "citations_since": 205,
   "h_index": 7,
   "h_index_since": 7,
   "i10_index": 6,
@@ -9,7 +9,7 @@
   "citations_by_year": {
    "2024": 39,
    "2025": 61,
-   "2026": 101
+   "2026": 103
   },
   "publications": [
    {
@@ -80,7 +80,7 @@
     "authors": "P Sahoo, A Dwivedi, SM Tuppad, S Gupta",
     "venue": "Construction and Building Materials 395, 132268",
     "year": 2023,
-    "cited_by": 40
+    "cited_by": 42
    },
    {
     "title": "Flow Characteristics of Cement Mortar with Varied Silica Fume for Additive Construction",
@@ -99,7 +99,7 @@
   ],
   "photo": null,
   "url": "https://scholar.google.com/citations?user=fG0DAJgAAAAJ",
-  "updated": "2026-11-23"
+  "updated": "2026-11-26"
  },
  "researchgate": {
   "score": 95.1,

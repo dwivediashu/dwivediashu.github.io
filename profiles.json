@@ -1,7 +1,7 @@
 {
  "scholar": {
-  "citations": 205,
-  "citations_since": 205,
+  "citations": 206,
+  "citations_since": 206,
   "h_index": 7,
   "h_index_since": 7,
   "i10_index": 6,
@@ -9,7 +9,7 @@
   "citations_by_year": {
    "2024": 39,
    "2025": 61,
-   "2026": 103
+   "2026": 104
   },
   "publications": [
    {
@@ -66,7 +66,7 @@
     "authors": "A Dwivedi, PRK Soda, CM Sahana, S Gupta",
     "venue": "Science of The Total Environment, 171654",
     "year": 2024,
-    "cited_by": 53
+    "cited_by": 54
    },
    {
     "title": "Influence of carbon sequestration in natural clay on engineering properties of cement-lime stabilized soil mortars",
@@ -99,7 +99,7 @@
   ],
   "photo": null,
   "url": "https://scholar.google.com/citations?user=fG0DAJgAAAAJ",
-  "updated": "2026-11-26"
+  "updated": "2026-12-01"
  },
  "researchgate": {
   "score": 95.1,
